@@ -1,5 +1,5 @@
 import { LayoutModeEnum } from "@@/constants/app-key"
-import { getLayoutsConfig } from "@@/utils/local-storage"
+import { getLayoutsConfig } from "@@/utils/cache/local-storage"
 
 /** 项目配置类型 */
 export interface LayoutsConfig {
@@ -35,18 +35,18 @@ export interface LayoutsConfig {
 
 /** 默认配置 */
 const DEFAULT_CONFIG: LayoutsConfig = {
-  showSettings: true,
-  layoutMode: LayoutModeEnum.Left,
-  showTagsView: true,
+  showSettings: false,
+  layoutMode: LayoutModeEnum.LeftTop,
+  showTagsView: false,
   fixedHeader: true,
-  showFooter: true,
+  showFooter: false,
   showLogo: true,
-  showNotify: true,
-  showThemeSwitch: true,
-  showScreenfull: true,
-  showSearchMenu: true,
+  showNotify: false,
+  showThemeSwitch: false,
+  showScreenfull: false,
+  showSearchMenu: false,
   cacheTagsView: false,
-  showWatermark: true,
+  showWatermark: false,
   showGreyMode: false,
   showColorWeakness: false
 }

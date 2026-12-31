@@ -1,5 +1,5 @@
 import { getCurrentUserApi } from "@@/apis/users"
-import { setToken as _setToken, getToken, removeToken } from "@@/utils/local-storage"
+import { setToken as _setToken, getToken, removeToken } from "@@/utils/cache/cookies"
 import { pinia } from "@/pinia"
 import { resetRouter, router } from "@/router"
 import { useSettingsStore } from "./settings"
